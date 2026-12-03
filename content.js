@@ -1,1 +1,0 @@
-window.SOLSTICE_CONTENT = {};
